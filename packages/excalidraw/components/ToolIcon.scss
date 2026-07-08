@@ -44,8 +44,14 @@
 
     border-radius: var(--border-radius-lg);
 
+    transition: background-color 150ms ease-in-out, transform 150ms ease-in-out;
+
     & + .ToolIcon__label {
       margin-inline-start: 0;
+    }
+
+    &:active {
+      transform: scale(0.94);
     }
 
     svg {
