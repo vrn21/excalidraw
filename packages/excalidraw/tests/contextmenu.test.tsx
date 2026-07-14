@@ -134,6 +134,7 @@ describe("contextMenu element", () => {
       "sendToBack",
       "bringToFront",
       "duplicateSelection",
+      "duplicateSelectionToRight",
       "hyperlink",
       "copyElementLink",
       "toggleElementLock",
@@ -229,6 +230,7 @@ describe("contextMenu element", () => {
       "sendToBack",
       "bringToFront",
       "duplicateSelection",
+      "duplicateSelectionToRight",
       "toggleElementLock",
     ];
 
@@ -287,6 +289,7 @@ describe("contextMenu element", () => {
       "sendToBack",
       "bringToFront",
       "duplicateSelection",
+      "duplicateSelectionToRight",
       "toggleElementLock",
     ];
 
